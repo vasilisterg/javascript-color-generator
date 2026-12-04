@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple random color generator built with vanilla JavaScript.">
+  <title>Color Generator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <p class="eyebrow">COLOR TOOL</p>
+    <h1>Color generator<span>.</span></h1>
+    <p class="subtitle">Find a color you love.</p>
+
+    <section class="preview" id="color-preview" aria-label="Color preview"></section>
+
+    <div class="color-details">
+      <div>
+        <p class="label">CURRENT COLOR</p>
+        <p id="hex-code" class="hex-code" aria-live="polite">#8B9A75</p>
+      </div>
+      <button id="copy-button" class="copy-button" type="button">Copy HEX</button>
+    </div>
+
+    <button id="generate-button" class="generate-button" type="button">Generate color <span aria-hidden="true">↗</span></button>
+    <p id="copy-status" class="status" aria-live="polite"></p>
+    <footer>Made with vanilla JavaScript</footer>
+  </main>
+</body>
+</html>
